@@ -10,4 +10,4 @@ After this, your bot will be started and you will be invited to the Listing Bot 
 
 If you have any questions, feel free to ask.
 
-- [Next: Getting Started](./Getting-Started)
+- [Commands and Features](./Features)
