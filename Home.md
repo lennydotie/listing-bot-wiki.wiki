@@ -15,9 +15,8 @@ You can obtain a Listing Bot by contacting one of my Discord accounts, which can
 
 ## Table of Contents
 
-- [Introduction](./Introduction)
 - [Getting Started](./Getting-Started)
+- [Commands and Features](./Features)
 - [Configuration](./Configuration)
-- [Commands and Usage](./Commands-and-Usage)
 - [FAQs](./FAQs)
 - [Changelog](./Changelog)
