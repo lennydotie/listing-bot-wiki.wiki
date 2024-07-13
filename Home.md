@@ -1,6 +1,6 @@
 # Welcome to the Listing Bot Wiki
 
-Welcome to the comprehensive guide for the Listing Bot. This wiki contains all the information you need to get started with the Listing Bot, understand its features, and configure it to suit your needs.
+Welcome to the guide for the Listing Bot. This wiki contains all the information you need to get started with the Listing Bot, understand its features, and configure it to suit your needs, if you have any suggestions, issues or questions please contact me [here](https://lenny.ie)
 
 ## How to Get a Listing Bot
 
