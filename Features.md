@@ -5,6 +5,7 @@
 - **User Management:**
   - Block users from using the bot’s commands.
   - Add or remove users with owner-level command access.
+  - Add or remove sellers which gives the seller role and permissions in the bot.
 
 - **Configuration Management:**
   - Update roles, channels, categories, and prices in the bot’s config.
@@ -34,6 +35,7 @@
   - Create and list Skyblock accounts or profiles with detailed information.
   - Update the price of listings.
   - Mark items as sold and remove them from the database and channels.
+  - Allow a offering feature for people to offer a certain amount on listings
 
 - **Information Retrieval:**
   - Find information about listings using various identifiers.
@@ -44,6 +46,9 @@
 
 - **Vouch System:**
   - Request vouches from customers with options for anonymous or non-anonymous reviews.
+
+- **Tags System:**
+  - /tag add remove and list, !payments if you set a payment tag and ![TagName] it will reply with tag content
 
 ## General Features:
 
@@ -103,6 +108,7 @@
 - **ticket add, remove, close, claim, and unclaim:** Manage ticket users, close tickets, claim, and unclaim tickets.
 - **update:** Re-fetches and updates data about a listing.
 - **vouch:** Requests a vouch from customers, allowing them to review non-anonymously or anonymously.
+- **tag add, remove and list:** Lets sellers set custom commands essentially, they can be used by !payments or ![tagname]
 
 ## Other Commands:
 
