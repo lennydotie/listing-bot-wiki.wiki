@@ -85,3 +85,13 @@ version: `2.0.13`
 - `/update` now updates the stored data for the username/profile (API data from Hypixel, use if data is outdated or inaccurate).
 - `/panel type: requestProfile`
   `/restart` to update. If there are any issues, please let me know!
+
+## 14/07/24
+**listing bot update**
+version: `2.0.14`
+*Bug fix + Tags + Offering on listings*
+- fixed `/account lowball`
+- added price option to delist incase it was not sold for the amount listed for
+- added offering option to list skyblock and list profile
+- added tags
+  `/restart` to update. If there are any issues, please let me know!
