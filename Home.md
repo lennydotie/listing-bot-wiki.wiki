@@ -4,7 +4,7 @@ Welcome to the guide for the Listing Bot. This wiki contains all the information
 
 ## How to Get a Listing Bot
 
-You can obtain a Listing Bot by contacting one of my Discord accounts, which can be found at [lenny.ie](https://lenny.ie). The price is $60 USD, and it is negotiable if you help advertise the bot. Payment options include:
+You can obtain a Listing Bot by contacting one of my Discord accounts, which can be found at [lenny.ie](https://lenny.ie). The price is $60 USD. Payment options include:
 
 - **Upfront Payment:** $60 upfront.
 - **Weekly Payments:** $15 per week for 4 weeks.
