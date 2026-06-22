@@ -7,7 +7,6 @@ Welcome to the guide for the Listing Bot. This wiki contains all the information
 You can obtain a Listing Bot by contacting one of my Discord accounts, which can be found at [lenny.ie](https://lenny.ie). The price is $60 USD. Payment options include:
 
 - **Upfront Payment:** $60 upfront.
-- **Weekly Payments:** $15 per week for 4 weeks.
 - **Monthly Hosting Fee:** $3 per month, due on the 7th of each month. If the hosting fee is not paid, your bot will be turned off until the payment is made.
 - **I can take almost any Payment, I just ask of you not to pay with fraudulent funds**
 
